@@ -140,7 +140,6 @@ const Favorites = () => {
         </div>
       )}
 
-      {/* Tips */}
       {favorites.length > 0 && (
         <div className="bg-gray-800/30 rounded-xl p-6">
           <h3 className="font-bold mb-3 flex items-center">
