@@ -130,10 +130,6 @@ const Login = () => {
                 <span className="text-gray-700 dark:text-gray-300">Admin:</span>
                 <span className="font-mono text-gray-900 dark:text-white">admin / admin123</span>
               </div>
-              <div className="flex justify-between bg-gray-100 dark:bg-gray-900/50 p-2 rounded">
-                <span className="text-gray-700 dark:text-gray-300">User:</span>
-                <span className="font-mono text-gray-900 dark:text-white">user / user123</span>
-              </div>
             </div>
           </div>
         </div>

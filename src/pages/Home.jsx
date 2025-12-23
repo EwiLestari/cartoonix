@@ -100,7 +100,7 @@ const Home = () => {
         />
       </section>
 
-      {/* Categories */}
+      
       <section>
         <h2 className="text-3xl font-bold mb-6">Browse Categories</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
