@@ -17,7 +17,7 @@ Aplikasi ini dibuat menggunakan React dan Vite karna saya sedang belajar tentang
   Digunakan untuk menyimpan film kartun yang disukai.Nah di fitur ini kita dapat melihat daftar film" yang kita sukai dan kita juga bisa menghapus film yang kita suka apabila kita sudah bosan atau sudah tidak suka
 
 - **Profil**  
-  Menampilkan informasi pengguna yang sedang login.Di fitur ini kita juga bisa mengedit data kita misal mengubah username atau password atau email. Di sini juga kita bisa menghapus akun kita atau logout
-- 
-**Admin**  
- fitur ini menampilkan halaman dashboard admin. Pada fitur ini kita dapat menambah film,edit,atau menghapus film.Fitur ini saya buat husus untuk admin saja
+  Menampilkan informasi pengguna atau admin yang sedang login.Di fitur ini kita juga bisa mengedit data kita misal mengubah username atau password atau email. Di sini juga kita bisa menghapus akun kita atau logout
+
+- **Admin**  
+ fitur ini menampilkan halaman dashboard admin. Pada fitur ini kita dapat menambah film,edit,atau menghapus film.Fitur ini saya buat khusus untuk admin saja
